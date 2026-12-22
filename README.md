@@ -34,15 +34,15 @@ Compare the response with the source code. Identify how `InventoryItem` and `Res
 
 Check Copilot's claims against the implementation. For example, the code selects items whose quantity on hand is at or below the reorder point, rounds the shortage up to a multiple of the order quantity, and accepts SKUs in the format `ABC-12345`. Consider what happens with unexpected inputs rather than assuming that the code validates them.
 
-## Generate an application README
+## Generate application documentation
 
 With the same files available as context, ask Copilot:
 
-> Create a README for this TypeScript inventory manager. Explain its purpose, project files, prerequisites, setup, available npm scripts, interfaces, and functions. Include a small usage example based on the actual code, and do not claim that features or tests exist unless the files show them.
+> Create application documentation in `APPLICATION.md` for this TypeScript inventory manager. Do not modify `README.md`. Explain the application's purpose, project files, prerequisites, setup, available npm scripts, interfaces, and functions. Include a small usage example based on the actual code, and do not claim that features or tests exist unless the files show them.
 
 Review the draft for accuracy and clarity. Check the example and SKU format against `inventoryManager.ts`, and check the commands against `package.json`. The package defines test scripts, but the presence of a script alone does not establish that test files exist or pass.
 
-Save the generated application documentation as `README.md` in a separate working folder so that you do not overwrite this lab's instructions. If you choose to replace the repository's lab README with application documentation, do so deliberately on a separate branch.
+Save the generated application documentation as `APPLICATION.md` in the repository root. Leave `README.md` unchanged so it continues to contain the lab instructions.
 
 ## Reflect on the results
 
